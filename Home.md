@@ -1,4 +1,6 @@
 Welcome to the WikiExercise wiki!
+Author: S. Garriott
+Date: 7 May 2025
 
 # surfreport/{beachId}
 
